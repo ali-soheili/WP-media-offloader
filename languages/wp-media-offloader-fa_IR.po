@@ -1,0 +1,611 @@
+
+msgid ""
+msgstr ""
+"Project-Id-Version: WP Media Offloader 1.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-08 14:20+0100\n"
+"PO-Revision-Date: 2026-12-08 00:00+0000\n"
+"Last-Translator: \n"
+"Language: fa_IR\n"
+"Language-Team: Persian\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "Media Offloader"
+msgstr "انتقال رسانه"
+
+msgid "Settings"
+msgstr "تنظیمات"
+
+msgid "Delete LOCAL copies of all offloaded files? Make sure the media domain shows them correctly first. Files on the media server are not touched."
+msgstr "نسخه‌های محلی همه فایل‌های منتقل‌شده حذف شوند؟ ابتدا مطمئن شوید دامنه رسانه آن‌ها را درست نمایش می‌دهد. فایل‌های روی سرور رسانه دست نمی‌خورند."
+
+msgid "Mark attachments as already on the media server, without uploading? Use this only if you copied the uploads folder to the server yourself."
+msgstr "پیوست‌ها بدون آپلود، به‌عنوان «موجود روی سرور رسانه» علامت‌گذاری شوند؟ فقط وقتی از این گزینه استفاده کنید که پوشه uploads را خودتان روی سرور کپی کرده باشید."
+
+msgid "Unexpected response from the server."
+msgstr "پاسخ غیرمنتظره از سرور."
+
+#, python-format
+msgid "Request failed: HTTP %s"
+msgstr "درخواست ناموفق بود: HTTP %s"
+
+msgid "Working…"
+msgstr "در حال انجام…"
+
+msgid "Login folder"
+msgstr "پوشه ورود"
+
+msgid "Up one level"
+msgstr "یک سطح بالاتر"
+
+msgid "Use this folder"
+msgstr "استفاده از این پوشه"
+
+msgid "No subfolders."
+msgstr "زیرپوشه‌ای وجود ندارد."
+
+msgid "Close"
+msgstr "بستن"
+
+msgid "Total: %1$s · On media server: %2$s · Not yet: %3$s · Waiting for retry: %4$s · Failed: %5$s"
+msgstr "کل: %1$s · روی سرور رسانه: %2$s · هنوز منتقل نشده: %3$s · در انتظار تلاش مجدد: %4$s · ناموفق: %5$s"
+
+#, python-format
+msgid "%1$s / ~%2$s (%3$s%%)"
+msgstr "%1$s از ~%2$s (%3$s%%)"
+
+msgid "%1$s — processed %2$s, OK %3$s, errors %4$s."
+msgstr "%1$s — پردازش‌شده %2$s، موفق %3$s، خطا %4$s."
+
+msgid "Finished"
+msgstr "پایان یافت"
+
+msgid "Stopped"
+msgstr "متوقف شد"
+
+msgid "Server error"
+msgstr "خطای سرور"
+
+#, python-format
+msgid "HTTP %s — retrying in 10 seconds…"
+msgstr "HTTP %s — تلاش مجدد تا ۱۰ ثانیه دیگر…"
+
+#, python-format
+msgid "Stopped after repeated errors (HTTP %s)"
+msgstr "پس از خطاهای پیاپی متوقف شد (HTTP %s)"
+
+msgid "A job is still running."
+msgstr "یک عملیات هنوز در حال اجراست."
+
+#, python-format
+msgid "Set in wp-config.php (%s)"
+msgstr "در wp-config.php تنظیم شده است (%s)"
+
+msgid "Existing media"
+msgstr "رسانه‌های موجود"
+
+msgid "Updates"
+msgstr "به‌روزرسانی‌ها"
+
+msgid "WP Media Offloader"
+msgstr "WP Media Offloader"
+
+msgid "Update settings saved."
+msgstr "تنظیمات به‌روزرسانی ذخیره شد."
+
+msgid "Checked GitHub for updates."
+msgstr "به‌روزرسانی‌ها از گیت‌هاب بررسی شد."
+
+msgid "Year / Month — 2026/12/ (WordPress default)"
+msgstr "سال / ماه — 2026/12/ (پیش‌فرض وردپرس)"
+
+msgid "Year — 2026/"
+msgstr "سال — 2026/"
+
+msgid "Year / Month / Day — 2026/12/05/"
+msgstr "سال / ماه / روز — 2026/12/05/"
+
+msgid "No subfolders (all files in one folder — not recommended for large libraries)"
+msgstr "بدون زیرپوشه (همه فایل‌ها در یک پوشه — برای کتابخانه‌های بزرگ توصیه نمی‌شود)"
+
+msgid "Automatic offloading of new uploads is OFF. Fill in the connection, click \"Test connection\", then turn it on."
+msgstr "انتقال خودکار آپلودهای جدید خاموش است. اطلاعات اتصال را وارد کنید، روی «آزمایش اتصال» بزنید و سپس آن را روشن کنید."
+
+msgid "1. Media server connection"
+msgstr "۱. اتصال به سرور رسانه"
+
+msgid "Tip: create a separate FTP account on the storage server whose home folder is only the media folder. Then these credentials can never reach your other files."
+msgstr "نکته: روی سرور ذخیره‌سازی یک حساب FTP جداگانه بسازید که پوشه خانگی‌اش فقط پوشه رسانه باشد. در این صورت این اطلاعات ورود هرگز به فایل‌های دیگر شما دسترسی نخواهد داشت."
+
+msgid "Protocol"
+msgstr "پروتکل"
+
+msgid "FTPS (FTP over TLS — recommended)"
+msgstr "FTPS (FTP روی TLS — توصیه‌شده)"
+
+msgid "Host"
+msgstr "میزبان"
+
+msgid "ftp.example.com or IP address"
+msgstr "ftp.example.com یا آدرس IP"
+
+msgid "Port"
+msgstr "پورت"
+
+msgid "Username"
+msgstr "نام کاربری"
+
+msgid "Password"
+msgstr "رمز عبور"
+
+msgid "Saved — leave empty to keep"
+msgstr "ذخیره شده — برای حفظ، خالی بگذارید"
+
+msgid "More secure: put define( 'WPMO_PASSWORD', '...' ); in wp-config.php instead of saving it here."
+msgstr "امن‌تر: به‌جای ذخیره در اینجا، عبارت define( 'WPMO_PASSWORD', '...' ); را در wp-config.php قرار دهید."
+
+msgid "Remote folder"
+msgstr "پوشه مقصد روی سرور"
+
+msgid "Browse…"
+msgstr "انتخاب پوشه…"
+
+msgid "The folder the media domain serves. Without a leading \"/\" it is inside the folder you land in after login, e.g. public_html/library. Nothing is ever written in the login folder itself."
+msgstr "پوشه‌ای که دامنه رسانه آن را نمایش می‌دهد. اگر با «/» شروع نشود، داخل پوشه‌ای است که پس از ورود در آن قرار می‌گیرید، مثلاً public_html/library. هیچ‌چیز مستقیماً در خود پوشه ورود نوشته نمی‌شود."
+
+msgid "Use \"/\" only if the FTP account is locked to the media folder. A path starting with \"/\" is an absolute path on the server."
+msgstr "فقط وقتی «/» را وارد کنید که حساب FTP به پوشه رسانه محدود شده باشد. مسیری که با «/» شروع شود، مسیر مطلق روی سرور است."
+
+msgid "Advanced"
+msgstr "پیشرفته"
+
+msgid "Passive mode (FTP)"
+msgstr "حالت Passive (FTP)"
+
+msgid "Ignore the IP address the server sends in passive mode (fixes hangs behind NAT/firewalls)"
+msgstr "نادیده گرفتن آدرس IP که سرور در حالت Passive می‌فرستد (رفع گیر کردن پشت NAT/فایروال)"
+
+msgid "Timeout (seconds)"
+msgstr "مهلت اتصال (ثانیه)"
+
+msgid "2. Domains"
+msgstr "۲. دامنه‌ها"
+
+msgid "Media URL"
+msgstr "آدرس رسانه"
+
+msgid "Public address of the remote folder above. It may include a subfolder."
+msgstr "آدرس عمومی پوشه مقصد بالا. می‌تواند شامل زیرپوشه هم باشد."
+
+msgid "Main site address(es)"
+msgstr "آدرس(های) سایت اصلی"
+
+#, python-format
+msgid "One per line. Image links with these addresses are switched to the media URL. Empty = %s"
+msgstr "هر آدرس در یک خط. پیوند تصاویری که این آدرس‌ها را دارند به آدرس رسانه تغییر می‌کند. خالی = %s"
+
+msgid "3. Folders and file names"
+msgstr "۳. پوشه‌ها و نام فایل‌ها"
+
+msgid "Folder structure"
+msgstr "ساختار پوشه‌ها"
+
+msgid "Custom…"
+msgstr "سفارشی…"
+
+#, python-brace-format
+msgid "Tokens: {year} {month} {day}. When you upload inside a post, WordPress uses that post's date for year/month (same as normal WordPress)."
+msgstr "متغیرها: {year} {month} {day}. وقتی داخل یک نوشته آپلود می‌کنید، وردپرس سال/ماه را از تاریخ همان نوشته می‌گیرد (مانند رفتار عادی وردپرس)."
+
+msgid "Fixed prefix folder"
+msgstr "پوشه ثابت ابتدای مسیر"
+
+msgid "(optional) e.g. previews"
+msgstr "(اختیاری) مثلاً previews"
+
+msgid "A new upload today would be served at:"
+msgstr "فایلی که امروز آپلود شود در این آدرس نمایش داده می‌شود:"
+
+msgid "Changing folders only affects new uploads; existing files keep their paths."
+msgstr "تغییر پوشه‌ها فقط روی آپلودهای جدید اثر دارد؛ فایل‌های موجود مسیر خود را حفظ می‌کنند."
+
+msgid "If a file with the same name exists"
+msgstr "اگر فایلی با همین نام وجود داشته باشد"
+
+msgid "Add a number like WordPress does (photo.jpg → photo-1.jpg) — recommended"
+msgstr "افزودن شماره مانند وردپرس (photo.jpg ← photo-1.jpg) — توصیه‌شده"
+
+msgid "Add a random code (photo-k3x9qa.jpg) — harder to guess"
+msgstr "افزودن کد تصادفی (photo-k3x9qa.jpg) — حدس زدن آن سخت‌تر است"
+
+msgid "Overwrite the existing file — dangerous: two attachments then share one file, and browsers may keep showing the old image"
+msgstr "بازنویسی فایل موجود — خطرناک: دو پیوست یک فایل مشترک خواهند داشت و ممکن است مرورگرها همچنان تصویر قدیمی را نشان دهند"
+
+msgid "Also check the media server for an existing file (one extra request per upload; catches files that were put there by hand)"
+msgstr "بررسی وجود فایل روی سرور رسانه هم انجام شود (یک درخواست اضافه برای هر آپلود؛ فایل‌هایی را که دستی آنجا گذاشته شده‌اند هم تشخیص می‌دهد)"
+
+msgid "File names"
+msgstr "نام فایل‌ها"
+
+msgid "Latin only: replace non-Latin (e.g. Persian) characters; if nothing usable is left, generate a name — recommended"
+msgstr "فقط لاتین: نویسه‌های غیرلاتین (مثلاً فارسی) جایگزین شوند؛ اگر چیزی قابل‌استفاده باقی نماند، نام ساخته شود — توصیه‌شده"
+
+msgid "Always generate a name (20261205-a8f3k2m9qz.jpg)"
+msgstr "همیشه نام ساخته شود (20261205-a8f3k2m9qz.jpg)"
+
+msgid "Keep the original name"
+msgstr "حفظ نام اصلی"
+
+msgid "4. Behaviour"
+msgstr "۴. رفتار"
+
+msgid "Offload new uploads"
+msgstr "انتقال آپلودهای جدید"
+
+msgid "Enabled"
+msgstr "فعال"
+
+msgid "Immediately, during the upload (the image is on the media server as soon as the upload finishes)"
+msgstr "بلافاصله، هنگام آپلود (تصویر به محض پایان آپلود روی سرور رسانه است)"
+
+msgid "In the background (faster uploads; served from this site for a few minutes)"
+msgstr "در پس‌زمینه (آپلود سریع‌تر؛ تا چند دقیقه از همین سایت نمایش داده می‌شود)"
+
+msgid "If an immediate upload fails, it is retried automatically every 5 minutes (up to 5 times); until then the image is served from this site."
+msgstr "اگر آپلود فوری ناموفق باشد، هر ۵ دقیقه به‌طور خودکار دوباره تلاش می‌شود (حداکثر ۵ بار)؛ تا آن زمان تصویر از همین سایت نمایش داده می‌شود."
+
+msgid "Only images (leave PDFs, ZIPs etc. on this site)"
+msgstr "فقط تصاویر (فایل‌های PDF، ZIP و مانند آن روی همین سایت بمانند)"
+
+msgid "Local copies after upload"
+msgstr "نسخه‌های محلی پس از آپلود"
+
+msgid "Delete all (saves the most space; files are downloaded back automatically when you edit an image or regenerate sizes)"
+msgstr "حذف همه (بیشترین صرفه‌جویی در فضا؛ هنگام ویرایش تصویر یا ساخت دوباره اندازه‌ها، فایل‌ها خودکار برگردانده می‌شوند)"
+
+msgid "Delete generated sizes, keep the main image"
+msgstr "حذف اندازه‌های ساخته‌شده، حفظ تصویر اصلی"
+
+msgid "Keep everything (useful while testing)"
+msgstr "نگه‌داشتن همه (برای دوره آزمایش مفید است)"
+
+msgid "Links"
+msgstr "پیوندها"
+
+msgid "Serve offloaded files from the media URL (featured images, galleries, srcset, media library)"
+msgstr "نمایش فایل‌های منتقل‌شده از آدرس رسانه (تصویر شاخص، گالری‌ها، srcset، کتابخانه رسانه)"
+
+msgid "Also rewrite image links typed inside post content — turn on only after ALL existing files are on the media server"
+msgstr "پیوند تصاویری که داخل محتوای نوشته‌ها نوشته شده‌اند هم بازنویسی شود — فقط وقتی روشن کنید که «همه» فایل‌های موجود روی سرور رسانه باشند"
+
+msgid "5. Image sizes"
+msgstr "۵. اندازه‌های تصویر"
+
+msgid "Each size is a separate file on the server. Generate only the sizes your theme really uses."
+msgstr "هر اندازه یک فایل جداگانه روی سرور است. فقط اندازه‌هایی را بسازید که پوسته شما واقعاً استفاده می‌کند."
+
+msgid "Sizes to create"
+msgstr "اندازه‌هایی که ساخته شوند"
+
+msgid "Only create the sizes checked below"
+msgstr "فقط اندازه‌های انتخاب‌شده زیر ساخته شوند"
+
+msgid "(cropped)"
+msgstr "(برش‌خورده)"
+
+msgid "Big image limit (px)"
+msgstr "حد تصویر بزرگ (پیکسل)"
+
+msgid "WordPress makes an extra \"-scaled\" copy of images larger than this. Set 0 to turn that off (recommended if your images are already prepared at the right size)."
+msgstr "وردپرس از تصاویر بزرگ‌تر از این اندازه یک نسخه اضافه «-scaled» می‌سازد. برای خاموش کردن آن 0 وارد کنید (اگر تصاویرتان از قبل در اندازه مناسب آماده شده‌اند توصیه می‌شود)."
+
+msgid "Check the setup"
+msgstr "بررسی پیکربندی"
+
+msgid "The test uses the values currently in the form (no need to save first). It uploads a small file into the remote folder, opens it through the media URL, then deletes it."
+msgstr "آزمایش از مقادیر فعلی فرم استفاده می‌کند (نیازی به ذخیره نیست). یک فایل کوچک در پوشه مقصد آپلود می‌کند، آن را از آدرس رسانه باز می‌کند و سپس حذفش می‌کند."
+
+msgid "Test connection"
+msgstr "آزمایش اتصال"
+
+msgid "Install .htaccess on media server"
+msgstr "نصب .htaccess روی سرور رسانه"
+
+msgid "The .htaccess goes into the remote folder only. It turns off folder listing, blocks running scripts there, and tells browsers to cache images for a year. It works on Apache and LiteSpeed servers."
+msgstr "فایل .htaccess فقط در پوشه مقصد قرار می‌گیرد. فهرست شدن پوشه‌ها را خاموش می‌کند، اجرای اسکریپت را در آنجا مسدود می‌کند و به مرورگرها می‌گوید تصاویر را یک سال نگه دارند. روی سرورهای Apache و LiteSpeed کار می‌کند."
+
+msgid "Configure and test the connection on the Settings tab first."
+msgstr "ابتدا اتصال را در زبانه تنظیمات پیکربندی و آزمایش کنید."
+
+msgid "A. Upload existing files"
+msgstr "الف. آپلود فایل‌های موجود"
+
+msgid "Uploads every attachment that is not on the media server yet. Keep this tab open. For large libraries the WP-CLI command \"wp wpmo offload\" is faster and safer."
+msgstr "هر پیوستی را که هنوز روی سرور رسانه نیست آپلود می‌کند. این زبانه را باز نگه دارید. برای کتابخانه‌های بزرگ، دستور WP-CLI «wp wpmo offload» سریع‌تر و مطمئن‌تر است."
+
+msgid "Start upload"
+msgstr "شروع آپلود"
+
+msgid "B. I copied the files myself"
+msgstr "ب. فایل‌ها را خودم کپی کرده‌ام"
+
+msgid "If you copied wp-content/uploads into the remote folder yourself (same folder structure), this only marks the attachments as offloaded — nothing is uploaded."
+msgstr "اگر wp-content/uploads را خودتان (با همان ساختار پوشه‌ها) در پوشه مقصد کپی کرده‌اید، این گزینه فقط پیوست‌ها را منتقل‌شده علامت می‌زند — چیزی آپلود نمی‌شود."
+
+msgid "Check that every file opens on the media URL first (slower, safer)"
+msgstr "ابتدا بررسی شود که هر فایل از آدرس رسانه باز می‌شود (کندتر، مطمئن‌تر)"
+
+msgid "Delete local copies right after marking"
+msgstr "حذف نسخه‌های محلی بلافاصله پس از علامت‌گذاری"
+
+msgid "Mark as offloaded"
+msgstr "علامت‌گذاری به‌عنوان منتقل‌شده"
+
+msgid "C. Free up space"
+msgstr "ج. آزادسازی فضا"
+
+msgid "Deletes local copies of files that are already on the media server."
+msgstr "نسخه‌های محلی فایل‌هایی را که روی سرور رسانه هستند حذف می‌کند."
+
+msgid "Delete local copies"
+msgstr "حذف نسخه‌های محلی"
+
+msgid "D. Retry failed"
+msgstr "د. تلاش مجدد برای موارد ناموفق"
+
+msgid "Tries again every item that is waiting or failed."
+msgstr "همه مواردی را که در انتظار یا ناموفق هستند دوباره امتحان می‌کند."
+
+msgid "Retry now"
+msgstr "تلاش مجدد"
+
+msgid "Stop"
+msgstr "توقف"
+
+msgid "Errors"
+msgstr "خطاها"
+
+msgid "Update status"
+msgstr "وضعیت به‌روزرسانی"
+
+msgid "Installed version"
+msgstr "نسخه نصب‌شده"
+
+msgid "Latest version on GitHub"
+msgstr "آخرین نسخه در گیت‌هاب"
+
+msgid "Update checks are turned off."
+msgstr "بررسی به‌روزرسانی خاموش است."
+
+msgid "Update now"
+msgstr "اکنون به‌روزرسانی کن"
+
+msgid "You are up to date."
+msgstr "افزونه به‌روز است."
+
+msgid "Not checked yet."
+msgstr "هنوز بررسی نشده است."
+
+#, python-format
+msgid "Last checked %s ago."
+msgstr "آخرین بررسی: %s پیش."
+
+msgid "Check for updates now"
+msgstr "بررسی به‌روزرسانی‌ها"
+
+msgid "GitHub source"
+msgstr "منبع گیت‌هاب"
+
+msgid "Update checks"
+msgstr "بررسی به‌روزرسانی"
+
+msgid "Check GitHub for new versions"
+msgstr "بررسی نسخه‌های جدید در گیت‌هاب"
+
+msgid "Turn this off on sites without internet access (e.g. an intranet). The plugin works fully without it."
+msgstr "در سایت‌های بدون دسترسی به اینترنت (مثلاً اینترانت) این گزینه را خاموش کنید. افزونه بدون آن کاملاً کار می‌کند."
+
+msgid "Repository"
+msgstr "مخزن"
+
+msgid "Format: owner/repository"
+msgstr "قالب: owner/repository"
+
+msgid "Update source"
+msgstr "منبع به‌روزرسانی"
+
+msgid "Branch: offer an update whenever the Version in the plugin file on the branch is higher"
+msgstr "شاخه: هر زمان نسخه (Version) در فایل افزونه روی شاخه بالاتر باشد، به‌روزرسانی پیشنهاد شود"
+
+msgid "Releases: offer an update only when a new GitHub Release is published"
+msgstr "انتشارها: فقط زمانی که یک Release جدید در گیت‌هاب منتشر شود، به‌روزرسانی پیشنهاد شود"
+
+msgid "Branch"
+msgstr "شاخه"
+
+msgid "Access token"
+msgstr "توکن دسترسی"
+
+msgid "Remove saved token"
+msgstr "حذف توکن ذخیره‌شده"
+
+msgid "Only needed if the repository is private. Use a fine-grained token with read-only “Contents” access to this repository."
+msgstr "فقط برای مخزن خصوصی لازم است. از یک توکن fine-grained با دسترسی فقط‌خواندنی «Contents» به این مخزن استفاده کنید."
+
+msgid "Save Changes"
+msgstr "ذخیره تغییرات"
+
+msgid "Sorry, you are not allowed to update plugins."
+msgstr "متأسفیم، شما اجازه به‌روزرسانی افزونه‌ها را ندارید."
+
+msgid "PHP on this server: FTP %1$s · FTPS %2$s · SFTP %3$s"
+msgstr "PHP این سرور: FTP %1$s · FTPS %2$s · SFTP %3$s"
+
+msgid "Choose a remote folder first (use Browse…). The plugin does not write in the login folder itself."
+msgstr "ابتدا پوشه مقصد را انتخاب کنید (از «انتخاب پوشه…» استفاده کنید). افزونه مستقیماً در خود پوشه ورود چیزی نمی‌نویسد."
+
+#, python-format
+msgid "Connected and logged in. Login folder: %s"
+msgstr "اتصال و ورود انجام شد. پوشه ورود: %s"
+
+msgid "The remote folder is the login folder itself. Choose a subfolder such as public_html/library."
+msgstr "پوشه مقصد همان پوشه ورود است. یک زیرپوشه مانند public_html/library انتخاب کنید."
+
+#, python-format
+msgid "The remote folder %s does not exist and could not be created."
+msgstr "پوشه مقصد %s وجود ندارد و ساختن آن ممکن نشد."
+
+#, python-format
+msgid "Created the remote folder %s"
+msgstr "پوشه مقصد %s ساخته شد"
+
+msgid "Check the remote folder and that the account may write there."
+msgstr "پوشه مقصد و اجازه نوشتن حساب در آن را بررسی کنید."
+
+#, python-format
+msgid "Uploaded a test file to %s"
+msgstr "یک فایل آزمایشی در %s آپلود شد"
+
+msgid "Could not open %1$s: %2$s (are DNS and SSL for the media domain ready?)"
+msgstr "باز کردن %1$s ممکن نشد: %2$s (آیا DNS و SSL دامنه رسانه آماده است؟)"
+
+msgid "Opened %1$s but got HTTP %2$d or different content. The remote folder is probably not the folder the media URL serves."
+msgstr "%1$s باز شد اما HTTP %2$d یا محتوای متفاوت دریافت شد. احتمالاً پوشه مقصد همان پوشه‌ای نیست که آدرس رسانه نمایش می‌دهد."
+
+#, python-format
+msgid "The test file is publicly reachable at %s — remote folder and media URL match."
+msgstr "فایل آزمایشی به‌صورت عمومی در %s در دسترس است — پوشه مقصد و آدرس رسانه با هم مطابقت دارند."
+
+msgid "Test file deleted. Everything works — remember to save the settings."
+msgstr "فایل آزمایشی حذف شد. همه‌چیز درست کار می‌کند — فراموش نکنید تنظیمات را ذخیره کنید."
+
+#, python-format
+msgid "Could not list %s"
+msgstr "فهرست کردن %s ممکن نشد"
+
+#, python-format
+msgid "Existing .htaccess backed up to %s"
+msgstr "از .htaccess موجود در %s نسخه پشتیبان گرفته شد"
+
+#, python-format
+msgid ".htaccess installed at %s"
+msgstr ".htaccess در %s نصب شد"
+
+msgid "Media server"
+msgstr "سرور رسانه"
+
+msgid "Offloaded"
+msgstr "منتقل‌شده"
+
+msgid "Failed"
+msgstr "ناموفق"
+
+msgid "Waiting for retry"
+msgstr "در انتظار تلاش مجدد"
+
+msgid "Repository, branch or release not found. If the repository is private, add an access token."
+msgstr "مخزن، شاخه یا انتشار پیدا نشد. اگر مخزن خصوصی است، توکن دسترسی اضافه کنید."
+
+msgid "The GitHub access token is invalid or expired."
+msgstr "توکن دسترسی گیت‌هاب نامعتبر یا منقضی است."
+
+msgid "GitHub API rate limit reached. Try again later or add an access token."
+msgstr "محدودیت درخواست API گیت‌هاب پر شده است. بعداً دوباره تلاش کنید یا توکن دسترسی اضافه کنید."
+
+msgid "GitHub returned HTTP %1$d. %2$s"
+msgstr "گیت‌هاب کد HTTP %1$d برگرداند. %2$s"
+
+msgid "Checking GitHub for updates is turned off."
+msgstr "بررسی به‌روزرسانی از گیت‌هاب خاموش است."
+
+msgid "Could not read the Version header from the plugin file on GitHub."
+msgstr "خواندن سرآیند Version از فایل افزونه در گیت‌هاب ممکن نشد."
+
+msgid "Recent changes"
+msgstr "تغییرات اخیر"
+
+msgid "No published release found on GitHub."
+msgstr "هیچ انتشار منتشرشده‌ای در گیت‌هاب پیدا نشد."
+
+msgid "View on GitHub"
+msgstr "مشاهده در گیت‌هاب"
+
+msgid "See the GitHub repository for changes."
+msgstr "برای مشاهده تغییرات به مخزن گیت‌هاب مراجعه کنید."
+
+msgid "GitHub did not return a download location."
+msgstr "گیت‌هاب آدرس دانلود را برنگرداند."
+
+msgid "Could not save the downloaded update."
+msgstr "ذخیره فایل به‌روزرسانی دانلودشده ممکن نشد."
+
+#, python-format
+msgid "Download from GitHub failed (HTTP %d)."
+msgstr "دانلود از گیت‌هاب ناموفق بود (HTTP %d)."
+
+msgid "The downloaded package does not contain the WP Media Offloader plugin file."
+msgstr "بسته دانلودشده شامل فایل افزونه WP Media Offloader نیست."
+
+msgid "Could not rename the update folder."
+msgstr "تغییر نام پوشه به‌روزرسانی ممکن نشد."
+
+msgid "Check for updates"
+msgstr "بررسی به‌روزرسانی"
+
+msgid "Attachment has no file."
+msgstr "پیوست فایلی ندارد."
+
+#, python-format
+msgid "Not found on media server: %s"
+msgstr "روی سرور رسانه پیدا نشد: %s"
+
+#, python-format
+msgid "Local file missing and not on server: %s"
+msgstr "فایل محلی وجود ندارد و روی سرور هم نیست: %s"
+
+msgid "The media server connection is not configured yet (host, username, remote folder and media URL are required)."
+msgstr "اتصال به سرور رسانه هنوز پیکربندی نشده است (میزبان، نام کاربری، پوشه مقصد و آدرس رسانه لازم است)."
+
+msgid "The PHP \"ftp\" extension is not installed on this server. Ask your host to enable it."
+msgstr "افزونه «ftp» در PHP این سرور نصب نیست. از میزبان خود بخواهید آن را فعال کند."
+
+msgid "This PHP build has no FTPS support. Use plain FTP or SFTP."
+msgstr "این نسخه PHP از FTPS پشتیبانی نمی‌کند. از FTP ساده یا SFTP استفاده کنید."
+
+#, python-format
+msgid "Local file not found: %s"
+msgstr "فایل محلی پیدا نشد: %s"
+
+#, python-format
+msgid "Could not create folder on the media server: %s"
+msgstr "ساختن پوشه روی سرور رسانه ممکن نشد: %s"
+
+msgid "Could not connect to %1$s:%2$d."
+msgstr "اتصال به %1$s:%2$d ممکن نشد."
+
+msgid "Login failed. Check the username and password."
+msgstr "ورود ناموفق بود. نام کاربری و رمز عبور را بررسی کنید."
+
+msgid "Upload failed: %1$s (%2$s)"
+msgstr "آپلود ناموفق بود: %1$s (%2$s)"
+
+#, python-format
+msgid "Download failed: %s"
+msgstr "دانلود ناموفق بود: %s"
+
+msgid "SFTP needs the PHP \"ssh2\" extension or phpseclib v3. Neither is available; use FTPS instead."
+msgstr "SFTP به افزونه «ssh2» در PHP یا phpseclib نسخه ۳ نیاز دارد. هیچ‌کدام در دسترس نیست؛ به‌جای آن از FTPS استفاده کنید."
+
+msgid "Could not start the SFTP subsystem."
+msgstr "راه‌اندازی زیرسیستم SFTP ممکن نشد."
+
+msgid "Uploads media and all generated image sizes to your own storage server over FTP/FTPS/SFTP and serves them from a separate media domain."
+msgstr "رسانه‌ها و همه اندازه‌های ساخته‌شده تصاویر را از طریق FTP/FTPS/SFTP روی سرور ذخیره‌سازی خودتان آپلود می‌کند و آن‌ها را از یک دامنه رسانه جداگانه نمایش می‌دهد."
+
+msgid "A Soheili"
+msgstr "A Soheili"
+

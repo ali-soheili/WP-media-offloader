@@ -1,0 +1,22 @@
+/* Uses logical properties so the page also looks right in RTL languages (e.g. Persian). */
+.wpmo-wrap .wpmo-locked { color: #996800; font-style: italic; margin-inline-start: 6px; }
+.wpmo-wrap .wpmo-ok { color: #008a20; }
+.wpmo-wrap .wpmo-no { color: #d63638; }
+.wpmo-wrap .ltr { direction: ltr; unicode-bidi: embed; }
+.wpmo-wrap input.ltr, .wpmo-wrap textarea.ltr { text-align: left; }
+.wpmo-wrap .wpmo-result p { margin: 4px 0; font-family: monospace; unicode-bidi: plaintext; }
+.wpmo-wrap .wpmo-sizes { margin-top: 8px; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 4px 16px; }
+.wpmo-wrap .wpmo-custom-pattern { margin-inline-start: 6px; }
+.wpmo-wrap .wpmo-stats { font-size: 14px; font-weight: 600; margin-top: 16px; }
+.wpmo-wrap .wpmo-tools { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+.wpmo-wrap .wpmo-tool { background: #fff; border: 1px solid #dcdcde; border-radius: 4px; padding: 12px 16px; }
+.wpmo-wrap .wpmo-tool h3 { margin-top: 0; }
+.wpmo-wrap .wpmo-progress { margin-top: 20px; max-width: 700px; }
+.wpmo-wrap .wpmo-bar { height: 18px; background: #f0f0f1; border: 1px solid #dcdcde; border-radius: 9px; overflow: hidden; }
+.wpmo-wrap .wpmo-bar span { display: block; height: 100%; width: 0; background: #2271b1; transition: width .3s; }
+.wpmo-wrap .wpmo-errors { max-height: 240px; overflow: auto; background: #fff; border: 1px solid #dcdcde; padding: 8px; white-space: pre-wrap; }
+.wpmo-wrap .wpmo-browser { margin-top: 8px; max-width: 520px; background: #fff; border: 1px solid #dcdcde; border-radius: 4px; padding: 8px 12px; }
+.wpmo-wrap .wpmo-browser-path { font-family: monospace; margin: 4px 0 8px; word-break: break-all; }
+.wpmo-wrap .wpmo-browser-list { max-height: 260px; overflow: auto; margin: 0; }
+.wpmo-wrap .wpmo-browser-list li { margin: 2px 0; }
+.wpmo-wrap .wpmo-browser-list a { text-decoration: none; display: inline-block; padding: 2px 4px; }
