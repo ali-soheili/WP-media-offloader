@@ -83,6 +83,8 @@ class WPMO_Admin {
 				'useFolder'      => __( 'Use this folder', 'wp-media-offloader' ),
 				'noSubfolders'   => __( 'No subfolders.', 'wp-media-offloader' ),
 				'close'          => __( 'Close', 'wp-media-offloader' ),
+				'newFolder'      => __( 'New subfolder name', 'wp-media-offloader' ),
+				'useNew'         => __( 'Use as new folder', 'wp-media-offloader' ),
 				/* translators: 1: total 2: offloaded 3: remaining 4: pending 5: failed */
 				'stats'          => __( 'Total: %1$s · On media server: %2$s · Not yet: %3$s · Waiting for retry: %4$s · Failed: %5$s', 'wp-media-offloader' ),
 				/* translators: 1: processed 2: total 3: percent */
@@ -723,17 +725,37 @@ class WPMO_Admin {
 		$path = implode( '/', array_filter( explode( '/', $path ), function ( $p ) {
 			return '' !== $p && '.' !== $p && '..' !== $p;
 		} ) );
-		$dirs = $t->list_dirs( $path );
 		$home = $t->home();
+		$note = '';
+
+		// The folder may not exist yet (it is created by "Test connection"): show its nearest existing parent.
+		if ( '' !== $path && ! $t->is_dir( $path ) ) {
+			$wanted = $path;
+			while ( '' !== $path && ! $t->is_dir( $path ) ) {
+				$path = false !== strpos( $path, '/' ) ? substr( $path, 0, strrpos( $path, '/' ) ) : '';
+			}
+			$note = sprintf(
+				/* translators: 1: folder that does not exist 2: folder shown instead */
+				__( 'The folder %1$s does not exist yet, so %2$s is shown. You can still use it: "Test connection" creates it.', 'wp-media-offloader' ),
+				$wanted,
+				'' === $path ? __( 'the login folder', 'wp-media-offloader' ) : $path
+			);
+		}
+
+		$dirs = $t->list_dirs( $path );
 		$t->close();
 		if ( false === $dirs ) {
-			/* translators: %s: folder path */
-			wp_send_json_error( sprintf( __( 'Could not list %s', 'wp-media-offloader' ), rtrim( $home, '/' ) . '/' . $path ) );
+			wp_send_json_error(
+				/* translators: %s: folder path */
+				sprintf( __( 'Could not list %s', 'wp-media-offloader' ), rtrim( $home, '/' ) . '/' . $path ) . ' — ' .
+				__( 'The login worked, but the server did not send the folder list. This is usually the FTP data connection: switch "Passive mode" or "Ignore the IP address…" under Advanced and try again. You can also type the folder name and click "Test connection".', 'wp-media-offloader' )
+			);
 		}
 		wp_send_json_success( array(
 			'home' => $home,
 			'path' => $path,
 			'dirs' => $dirs,
+			'note' => $note,
 		) );
 	}
 

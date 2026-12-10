@@ -324,18 +324,38 @@ class WPMO_Transport_FTP extends WPMO_Transport {
 				return $out;
 			}
 		}
-		// Fallback: parse a Unix-style "ls -l" listing.
+		// Fallback 1: parse a Unix-style "ls -l" listing.
 		$raw = @ftp_rawlist( $this->conn, $dir );
-		if ( ! is_array( $raw ) ) {
-			return false;
+		if ( is_array( $raw ) && ! empty( $raw ) ) {
+			$out = array();
+			foreach ( $raw as $line ) {
+				if ( isset( $line[0] ) && 'd' === $line[0] ) {
+					$parts = preg_split( '/\s+/', $line, 9 );
+					if ( isset( $parts[8] ) ) {
+						$out[] = $parts[8];
+					}
+				}
+			}
+			return $out;
+		}
+		// Fallback 2: plain name list, then test each name (slower, works on picky servers).
+		$names = @ftp_nlist( $this->conn, $dir );
+		if ( ! is_array( $names ) ) {
+			// Some servers only list the current folder.
+			$cwd = @ftp_pwd( $this->conn );
+			if ( @ftp_chdir( $this->conn, $dir ) ) {
+				$names = @ftp_nlist( $this->conn, '.' );
+				@ftp_chdir( $this->conn, $cwd ? $cwd : $this->home );
+			}
+		}
+		if ( ! is_array( $names ) ) {
+			return is_array( $raw ) ? array() : false; // Empty rawlist = empty folder.
 		}
 		$out = array();
-		foreach ( $raw as $line ) {
-			if ( isset( $line[0] ) && 'd' === $line[0] ) {
-				$parts = preg_split( '/\s+/', $line, 9 );
-				if ( isset( $parts[8] ) ) {
-					$out[] = $parts[8];
-				}
+		foreach ( array_slice( $names, 0, 500 ) as $n ) {
+			$name = basename( $n );
+			if ( '' !== $name && '.' !== $name && '..' !== $name && $this->raw_is_dir( rtrim( $dir, '/' ) . '/' . $name ) ) {
+				$out[] = $name;
 			}
 		}
 		return $out;

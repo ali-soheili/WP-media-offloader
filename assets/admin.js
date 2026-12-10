@@ -107,6 +107,9 @@
 			document.createTextNode( ' ' + full )
 		).appendTo( $browser );
 
+		if ( d.note ) {
+			$( '<p class="notice notice-info inline">' ).text( d.note ).appendTo( $browser );
+		}
 		if ( d.path === '' ) {
 			$( '<p class="description">' ).text( t.loginFolder + ': ' + d.home ).appendTo( $browser );
 		}
@@ -133,6 +136,20 @@
 				} )
 			).appendTo( $list );
 		} );
+
+		// A folder that does not exist yet: it is created by "Test connection".
+		var $new = $( '<p class="wpmo-browser-new">' ).appendTo( $browser );
+		var $name = $( '<input type="text" class="regular-text ltr">' ).attr( 'placeholder', t.newFolder ).appendTo( $new );
+		$new.append( ' ' );
+		$( '<button type="button" class="button">' ).text( t.useNew ).on( 'click', function () {
+			var name = $.trim( $name.val() ).replace( /^\/+|\/+$/g, '' ).replace( /\.\./g, '' );
+			if ( ! name ) {
+				$name.trigger( 'focus' );
+				return;
+			}
+			$( '#wpmo-root' ).val( d.path ? d.path + '/' + name : name ).trigger( 'change' );
+			$browser.prop( 'hidden', true ).empty();
+		} ).appendTo( $new );
 
 		var $actions = $( '<p>' ).appendTo( $browser );
 		if ( d.path !== '' ) {

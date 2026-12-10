@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: WP Media Offloader 1.1.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-08 14:20+0100\n"
-"PO-Revision-Date: 2026-12-08 00:00+0000\n"
+"PO-Revision-Date: 2026-12-08 14:20+0100\n"
 "Last-Translator: \n"
 "Language: fa_IR\n"
 "Language-Team: Persian\n"
@@ -29,7 +29,6 @@ msgstr "پیوست‌ها بدون آپلود، به‌عنوان «موجود �
 msgid "Unexpected response from the server."
 msgstr "پاسخ غیرمنتظره از سرور."
 
-#, python-format
 msgid "Request failed: HTTP %s"
 msgstr "درخواست ناموفق بود: HTTP %s"
 
@@ -608,4 +607,19 @@ msgstr "رسانه‌ها و همه اندازه‌های ساخته‌شده ت
 
 msgid "A Soheili"
 msgstr "A Soheili"
+
+msgid "New subfolder name"
+msgstr "نام زیرپوشه جدید"
+
+msgid "Use as new folder"
+msgstr "استفاده به‌عنوان پوشه جدید"
+
+msgid "The folder %1$s does not exist yet, so %2$s is shown. You can still use it: \"Test connection\" creates it."
+msgstr "پوشه %1$s هنوز وجود ندارد، به همین دلیل %2$s نمایش داده می‌شود. همچنان می‌توانید از آن استفاده کنید: «آزمایش اتصال» آن را می‌سازد."
+
+msgid "the login folder"
+msgstr "پوشه ورود"
+
+msgid "The login worked, but the server did not send the folder list. This is usually the FTP data connection: switch \"Passive mode\" or \"Ignore the IP address…\" under Advanced and try again. You can also type the folder name and click \"Test connection\"."
+msgstr "ورود موفق بود، اما سرور فهرست پوشه‌ها را نفرستاد. معمولاً مشکل از اتصال داده FTP است: در بخش «پیشرفته» گزینه «حالت Passive» یا «نادیده گرفتن آدرس IP…» را تغییر دهید و دوباره امتحان کنید. همچنین می‌توانید نام پوشه را تایپ کنید و روی «آزمایش اتصال» بزنید."
 

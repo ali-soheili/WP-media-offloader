@@ -2,7 +2,7 @@
 /**
  * Plugin Name: WP Media Offloader
  * Description: Uploads media and all generated image sizes to your own storage server over FTP/FTPS/SFTP and serves them from a separate media domain.
- * Version: 1.1.0
+ * Version: 1.1.1
  * Author: A Soheili
  * Text Domain: wp-media-offloader
  * Domain Path: /languages
